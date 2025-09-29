@@ -91,6 +91,7 @@ optional arguments:
 If you'd like to extend this tool, consider:
 
 - Adding CSV/JSON output formats.
+- Service detection (`in progress`)
 - Adding a progress indicator or simple progress bar for large scans.
 - Implementing chunked scanning so results persist during long scans.
 - Adding reverse DNS lookups for discovered hosts.
@@ -103,7 +104,7 @@ Feel free to improve this tool and include any additional features you want and 
 ```bash
 git add . 
 git commit -M "commit message"
-git push 
+git push -u origin main
 ```
 
 ---
@@ -120,6 +121,9 @@ Result:
 
 Programmatic example:
 
+Copy and paste this code to the same directory as the port scanner for easy implementation save as `test.py`.
+Your IP address may be differet from mine though, make sure to change that. If you're not sure of what your ip address is, in your linux machine type `ifconfig` and check your active interface.
+
 ```py
 from portscanner import PortScanner
 
@@ -132,6 +136,11 @@ if open_ports:
 else:
     print("No open ports found.")
 ```
+![alt text](screenshots/test_file.png)
+
+Result:
+
+![alt text](screenshots/test_scan_result.png)
 
 ---
 

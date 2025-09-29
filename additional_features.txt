@@ -1,0 +1,6 @@
+Other features to include,
+
+- readinG targets from a file 
+using  a target file, probably -M for 
+- service scannner
+- improve outputs  result based on the targets scanned

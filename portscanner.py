@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """
+    CURRENT FEATURES
 Port scanner (safe, TCP connect style)
 - Concurrent
 - Socket timeouts & resource-safe
@@ -149,3 +150,14 @@ if __name__ == "__main__":
         print(f"Saved results to {args.out}")
     else:
         print("No opened ports found in range.")
+
+
+"""
+Other features to include,
+
+- reading targets from a file 
+using  a target file, probably -M for 
+- service detection
+- improve outputs  result based on the targets scanned
+
+"""
