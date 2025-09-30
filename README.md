@@ -152,4 +152,4 @@ If you enjoyed using this tools, Please give a star and  follow for more.
 ---
 
 ## Disclaimer
-Please use this tool responsibly, scan only network ypou are authorized to scan. I will not be held responsible for any harm or damage caused by this tool.
+Please use this tool responsibly, scan only network you are authorized to scan. I will not be held responsible for any harm or damage caused by this tool.
